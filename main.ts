@@ -5,7 +5,7 @@
 // shipped, then confess the known issue in the same breath. The wit comes
 // from specificity — a chair that quietly became a wardrobe, a gym plan
 // still stuck on v0.0.1 — not from generic jokes. One line, no hedging,
-// no second paragraph, no patch notes that promise a future sprint.
+// no second paragraph, and no patch notes promising a future sprint.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
